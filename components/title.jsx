@@ -3,8 +3,17 @@ export default function Title(){
     <div className="flex justify-center items-start">
         <div className="flex justify-end">
         <div className="flex-end">
-         <h1 className='text-[70px] sm:text-[65px] text-right pr-1'>Paul</h1>
-         <h1 className='text-[70px] sm:text-[65px] text-right pr-1'>Su</h1>
+      <div className="pr-1 flex justify-end">
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#929FDE]'>P</h1>
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#C092DE]'>a</h1>
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#DECB92]'>u</h1>
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#C092DE]'>l</h1>
+      </div>
+      <div className="pr-1 flex justify-end">
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#DECB92] '>S</h1>
+         <h1 className='text-[70px] sm:text-[65px] text-right text-[#929FDE]'>u</h1>
+      </div>
+         
         </div>
         </div>
         <div className="flex justify-start items-start">

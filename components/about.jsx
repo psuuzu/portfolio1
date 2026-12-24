@@ -4,7 +4,7 @@ import Social from "@/components/ui/social"
 export default function About() {
     return (
         <section>
-            <h1 className='text-[40px] md:text-[50px] mt-[60px]'>About</h1>   
+            <h1 className='text-[40px] md:text-[50px] mt-[60px] text-[#DECB92]'>About</h1>   
             <p className="mt-[20px]">
                 I am a UX designer with a passion for creating intuitive solutions that bridge the gap between people and technology. My work combines visual appeal with research and principles. 
             </p>

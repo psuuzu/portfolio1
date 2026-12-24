@@ -25,8 +25,8 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
              
                 <div onClick={()=> setProject("ux")} className="px-[10px] cursor-pointer">
                     <div className="flex items-center">
-                        <h2 className="text-[26px]">Route</h2>
-                        <div className="bg-white rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px] text-[#929FDE]">Route</h2>
+                        <div className="bg-[#929FDE] rounded-sm px-[5px] mx-[5px]">
                             <h2 className="text-[22px] !text-black">01</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">UX/UI Work</p>
@@ -43,8 +43,8 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                 
                 <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("create")}>
                     <div className="flex items-center">
-                        <h2 className="text-[26px]">Route</h2>
-                        <div className="bg-white rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px] text-[#C092DE]">Route</h2>
+                        <div className="bg-[#C092DE] rounded-sm px-[5px] mx-[5px]">
                             <h2 className="text-[22px] !text-black">02</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">Playground</p>
@@ -59,8 +59,8 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                 > 
                 <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("about")}>
                     <div className="flex items-center">
-                        <h2 className="text-[26px]">Route</h2>
-                        <div className="bg-white rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px] text-[#DECB92]">Route</h2>
+                        <div className="bg-[#DECB92] rounded-sm px-[5px] mx-[5px]">
                             <h2 className="text-[22px] !text-black">03</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">About Me</p>
