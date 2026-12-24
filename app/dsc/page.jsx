@@ -48,7 +48,7 @@ export default function Dsc(){
             <section className='flex justify-center bg-[#1e1e1e]'>
                 <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto'>
                     <p className="!text-[20px] mt-[60px] !text-white">
-                        The club's brand guidelines, called for a modern, technical identity that reflected DSCubed's position as the leading data science club. The existing website fell short
+                        The club's brand guidelines, called for a modern, technical identity that reflected DSCubed's position as the leading data science club. The existing website fell short.
                     </p>
                     <p className="mt-[20px]">
                         Led website analysis, ideation, committee presentation, and feedback collection. Collaborated with a team of designers to develop wireframes and prototypes.
