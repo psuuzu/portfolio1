@@ -79,7 +79,7 @@ export default function Home() {
 
 if (project === "ux") {
   projectcontent = (
-    <section>
+    <section className="w-full flex items-center flex-col">
     <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto z-40 bg-black'>    
       <div className="h-[20px]"></div>
       <Fadein><Surroundsound /></Fadein>
