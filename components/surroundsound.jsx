@@ -19,7 +19,7 @@ export default function Surroundsound() {
             </p>
             
             <div className="flex justify-center">
-                <Button variant="outline" onClick={() => router.push("surroundsound")} className="mt-[25px] bg-[#929FDE] hover:bg-black hover:border hover:border-[#929FDE] text-black hover:text-[#929FDE]">
+                <Button variant="outline" onClick={() => router.push("surroundsound")} className="mt-[25px] hover:bg-black hover:border hover:border-[#929FDE] text-black hover:text-[#929FDE]">
                     <h4>View more</h4>
                 </Button>
             </div>

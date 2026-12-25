@@ -1,8 +1,23 @@
 import { Button } from "./ui/button"
 import * as motion from "motion/react-client"
+import { useState } from "react"
 import React from "react";
 
 export default function Map({ project, setProject, showSecondDiv , setShowSecondDiv}){
+    const [hovered, setHovered] = useState(null);
+    const colours = {
+        ux: "#929FDE",
+        create: "#C092DE",
+        about: "#DECB92"
+    }
+    function colour(id) { 
+        if (hovered === id || project === id) {
+            return colours[id];
+        } else {
+            return "#fff";
+        }
+    }
+
     return(
      
         <div className="flex flex-1 justify-center w-[95vw] h-full">
@@ -23,10 +38,13 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                 whileTap={{ scale: 0.9 }}
                 className="flex flex-row"> 
              
-                <div onClick={()=> setProject("ux")} className="px-[10px] cursor-pointer">
+                <div onClick={()=> setProject("ux")} className="px-[10px] cursor-pointer"
+                    onPointerEnter={() => setHovered("ux")}
+                    onPointerLeave={() => setHovered(null)}
+                >
                     <div className="flex items-center">
-                        <h2 className="text-[26px] text-[#929FDE]">Route</h2>
-                        <div className="bg-[#929FDE] rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px]" style={{ color: colour("ux") }}>Route</h2>
+                        <div className=" rounded-sm px-[5px] mx-[5px] " style={{ backgroundColor: colour("ux") }}>
                             <h2 className="text-[22px] !text-black">01</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">UX/UI Work</p>
@@ -41,10 +59,13 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                 whileTap={{ scale: 0.9 }}
                 > 
                 
-                <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("create")}>
+                <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("create")}
+                    onPointerEnter={() => setHovered("create")}
+                    onPointerLeave={() => setHovered(null)}
+                >
                     <div className="flex items-center">
-                        <h2 className="text-[26px] text-[#C092DE]">Route</h2>
-                        <div className="bg-[#C092DE] rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px]" style={{ color: colour("create") }}>Route</h2>
+                        <div className=" rounded-sm px-[5px] mx-[5px] " style={{ backgroundColor: colour("create") }}>
                             <h2 className="text-[22px] !text-black">02</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">Playground</p>
@@ -57,10 +78,13 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
                 > 
-                <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("about")}>
+                <div className="mt-[8vh] px-[10px] cursor-pointer" onClick={()=> setProject("about")}
+                    onPointerEnter={() => setHovered("about")}
+                    onPointerLeave={() => setHovered(null)}
+                >
                     <div className="flex items-center">
-                        <h2 className="text-[26px] text-[#DECB92]">Route</h2>
-                        <div className="bg-[#DECB92] rounded-sm px-[5px] mx-[5px]">
+                        <h2 className="text-[26px]" style={{ color: colour("about") }}>Route</h2>
+                        <div className=" rounded-sm px-[5px] mx-[5px] " style={{ backgroundColor: colour("about") }}>
                             <h2 className="text-[22px] !text-black">03</h2>
                         </div>
                         <p className="!text-[20px] ml-[5px]">About Me</p>

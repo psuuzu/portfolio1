@@ -17,7 +17,7 @@ export default function About() {
             <Line></Line>
             <div className="w-full flex flex-col sm:flex-row sm:justify-between items-center mt-[40px]">
                 <div className="flex flex-row items-center mb-[5px] sm:m-0">
-                    <h2 className='text-[20px] md:text-[24px]'>Contacts</h2>
+                    <h2 className='text-[20px] md:text-[24px] '>Contacts</h2>
                     <p className="ml-[20px]">psuuzu@gmail.com</p>
                 </div>
                 <div className="mt-[20px] sm:mt-0">

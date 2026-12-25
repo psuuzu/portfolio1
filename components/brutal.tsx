@@ -13,7 +13,7 @@ export default function Brutal() {
                     restructuring a booking flow under complaint pressure, and untangling a rewards system the founder built as three separate parts. A service-design fix disguised as a UI problem. 
                 </p>
                 <div className="flex justify-center sm:justify-end">
-                    <Button onClick={() =>  router.push("brutalsurf")} variant="outline" className="mt-[25px] bg-[#929FDE] hover:bg-black hover:border hover:border-[#929FDE] text-black hover:text-[#929FDE]"><h4>View more</h4></Button>
+                    <Button onClick={() =>  router.push("brutalsurf")} variant="outline" className="mt-[25px] hover:bg-black hover:border hover:border-[#929FDE] text-black hover:text-[#929FDE]"><h4>View more</h4></Button>
                 </div>
                 
             </div>

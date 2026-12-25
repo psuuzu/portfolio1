@@ -17,6 +17,7 @@ import Landing from "@/components/landing";
 import Portf from "@/components/portf"
 import Footer from "@/components/ui/footer";
 import About from "@/components/about";
+import Socialfooter from "@/components/ui/socialfooter";
 import { useState, useEffect } from 'react';
 
 
@@ -78,7 +79,8 @@ export default function Home() {
 
 if (project === "ux") {
   projectcontent = (
-    <>
+    <section>
+    <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto z-40 bg-black'>    
       <div className="h-[20px]"></div>
       <Fadein><Surroundsound /></Fadein>
       <Line />
@@ -88,27 +90,33 @@ if (project === "ux") {
       <Line />
       <Fadein><Dscweb /></Fadein>
       <Line />
-      <Footer></Footer>
-    </>
+      <Footer project={project}></Footer>
+    </div>
+    <Socialfooter></Socialfooter>
+    </section>
   );
 } else if (project === "create") {
   projectcontent = (
-    <>
+    <section className="w-full flex items-center flex-col">
+    <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto z-40 bg-black'>    
       <Fadein><Ani /></Fadein>
       <Line />
       <Fadein><Movement /></Fadein>
       <Line />
       <Fadein><Portf/></Fadein>
       <Line />
-      <Footer></Footer>
-    </>
+      <Footer project={project}></Footer>
+    </div>
+    <Socialfooter></Socialfooter>
+    </section>
   );
 } else if (project === "about") {
   projectcontent = (
-    <>
+    <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto z-40 bg-black'>    
       <div className="h-[20px]"></div>
       <Fadein><About /></Fadein>
-    </>
+    </div>
+      
   );
 }
 
@@ -126,12 +134,7 @@ if (project === "ux") {
     </section>
 
       <section className='flex justify-center'>
-        <div className='w-[90vw] sm:w-[70vw] md:w-[60vw] lg:w-[50vw] h-auto z-40 bg-black'>    
-          
-          {projectcontent}
-          
-       
-        </div>
+        {projectcontent}
       </section>
     </>
   );

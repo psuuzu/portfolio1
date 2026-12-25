@@ -10,7 +10,7 @@ export default function Ani(){
             <p>Mixing pixel art and animation mechanics with vanila Javascript, Html and Css.</p>
             <div className="flex justify-center">
             <a href="https://github.com/psuuzu/animation" target="_blank">
-                <Button variant="outline" className="mt-[25px] bg-[#C092DE] hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Github</h4></Button>
+                <Button variant="outline" className="mt-[25px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Github</h4></Button>
             </a>
             </div>
         </section>

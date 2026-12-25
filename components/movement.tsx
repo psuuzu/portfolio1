@@ -126,19 +126,19 @@ export default function Movement() {
         <section className="sm:flex justify-center mt-[10px]">
           <div className="h-auto flex flex-col w-full sm:w-[126px] sm:justify-center mx-[5px] align-middle">
             <div className="flex justify-center">
-              <Button onClick={up} variant="outline" className=" w-[40px]"> W </Button>
+              <Button onClick={up} variant="outline" className=" w-[40px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"> W </Button>
             </div>
             <div className="flex justify-center">
-              <Button onClick={left} variant="outline" className=" w-[40px] m-[2px]"> A</Button>
-              <Button onClick={down} variant="outline" className=" w-[40px] m-[2px]"> S</Button>
-              <Button onClick={right} variant="outline" className=" w-[40px] m-[2px]"> D</Button>
+              <Button onClick={left} variant="outline" className=" w-[40px] m-[2px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"> A</Button>
+              <Button onClick={down} variant="outline" className=" w-[40px] m-[2px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"> S</Button>
+              <Button onClick={right} variant="outline" className=" w-[40px] m-[2px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"> D</Button>
             </div>
           </div>
           <div className="flex sm:w-[35vw] items-center space-x-2 flex-col mx-[10px] ">
             <p className="text-[16px] text-gray-400">Enter program using letters : W, A, S, D</p>
             <div className="flex mt-[5px]">
-            <Input type="email" ref={inputRef} className="h-[30px] w-[45vw] sm:w-[25vw] border-r-0 rounded-r-none"/>
-            <Button type="submit" variant="outline" onClick={run}  className="h-[30px]  hover:bg-black hover:border hover:border-input text-black hover:text-white"><h4>Enter</h4></Button>
+            <Input type="email" ref={inputRef} className="h-[30px] w-[45vw] sm:w-[25vw] border-r-0 rounded-r-none text-[#C092DE]"/>
+            <Button type="submit" variant="outline" onClick={run}  className="h-[30px]   hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Enter</h4></Button>
             </div>
           </div>
         </section>
@@ -148,7 +148,7 @@ export default function Movement() {
         <p className="text-[16px]">This is a Javascript program that allows user to move and program the block around, leaving a trail behind. This project is then integrated into this website by adjusting javascript into typescript rules</p>
         <div className="flex justify-center">
           <a href="https://github.com/psuuzu/portfolio1/blob/master/components/movement.tsx" target="_blank">
-          <Button variant="outline"  className="mt-[25px] bg-[#C092DE] hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Github</h4></Button>
+          <Button variant="outline"  className="mt-[25px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Github</h4></Button>
           </a>
         </div>
         </>

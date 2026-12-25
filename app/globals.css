@@ -178,7 +178,7 @@ body{
 
 /* movement program dot */
 .turtle{
-  background-color: white;
+  background-color: #C092DE;
   width: 2%;
   height: 2% ;
   position: absolute;
