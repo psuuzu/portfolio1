@@ -70,7 +70,7 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                         </div>
                         <p className="!text-[20px] ml-[5px]">Playground</p>
                     </div>
-                    <p className="!text-[#838383] mt-[2px]">Idea -------------- Code</p>
+                    <p className="!text-[#838383] mt-[2px]">Concept --------- Code</p>
                 </div>  
                 </motion.div>
                 
@@ -89,7 +89,7 @@ export default function Map({ project, setProject, showSecondDiv , setShowSecond
                         </div>
                         <p className="!text-[20px] ml-[5px]">About Me</p>
                     </div>
-                    <p className="!text-[#838383] mt-[2px]">Background ----- Next</p>
+                    <p className="!text-[#838383] mt-[2px]">Background ------ Next</p>
                 </div>
                 </motion.div>
             </section>
