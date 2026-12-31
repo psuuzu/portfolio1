@@ -135,7 +135,7 @@ export default function Movement() {
             </div>
           </div>
           <div className="flex sm:w-[35vw] items-center space-x-2 flex-col mx-[10px] ">
-            <p className="text-[16px] text-gray-400">Enter program using letters : W, A, S, D</p>
+            <div className="sm:h-[30px] h-[10px]"></div>
             <div className="flex mt-[5px]">
             <Input type="email" ref={inputRef} className="h-[30px] w-[45vw] sm:w-[25vw] border-r-0 rounded-r-none text-[#C092DE]"/>
             <Button type="submit" variant="outline" onClick={run}  className="h-[30px]   hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Enter</h4></Button>
@@ -145,7 +145,9 @@ export default function Movement() {
       
         <h2 className='text-[26px] md:text-[30px] mt-[20px]'>Programmable Movement</h2>
         <h3 className=" mb-[15px]">Front End | University Coursework </h3>
-        <p className="text-[16px]">This is a Javascript program that allows user to move and program the block around, leaving a trail behind. This project is then integrated into this website by adjusting javascript into typescript rules</p>
+        <p className="text-[16px]">
+          Program your drawing using letters : 'W' 'A' 'S' 'D' (not case or space sensitive) 
+        </p>
         <div className="flex justify-center">
           <a href="https://github.com/psuuzu/portfolio1/blob/master/components/movement.tsx" target="_blank">
           <Button variant="outline"  className="mt-[25px]  hover:bg-black hover:border hover:border-[#C092DE] text-black hover:text-[#C092DE]"><h4>Github</h4></Button>
