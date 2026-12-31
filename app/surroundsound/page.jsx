@@ -72,7 +72,7 @@ export default function Surroundsoundm() {
                               
                             <li>
                                 <h2 className='!text-[26px] text-[rgb(200,200,200)]'>Lacks Context Awareness</h2>
-                                <p>Existing tools have no awareness of the user's surroundings, so music discovery can't respond to the moment they are in.</p>
+                                <p>People switch up thier music for different occasions. A gym playlist wont be the same as a relaxing evening playlist.</p>
                             </li>
                         </ul> 
                     </div>
