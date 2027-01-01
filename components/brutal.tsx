@@ -10,7 +10,7 @@ export default function Brutal() {
                 <h2 className='text-[26px] md:text-[30px] mt-[20px] sm:mt-0'>BrutalSurfCam</h2>
                 <h3 className="mb-[15px]">UX Consulting | Freelance</h3>
                 <p className="text-[16px]">
-                    Restructuring a booking flow under complaint pressure, and untangling a rewards system the founder built as three separate parts. A service-design fix disguised as a UI problem. 
+                    Restructuring a booking flow under complaint pressure, and untangling a fragmented rewards system. A service-design fix disguised as a UI problem. 
                 </p>
                 <div className="flex justify-center sm:justify-end">
                     <Button onClick={() =>  router.push("brutalsurf")} variant="outline" className="mt-[25px] hover:bg-black hover:border hover:border-[#929FDE] text-black hover:text-[#929FDE]"><h4>View more</h4></Button>

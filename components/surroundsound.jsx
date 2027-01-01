@@ -15,7 +15,7 @@ export default function Surroundsound() {
 
             <h3 className="mb-[15px]">UX Design | Winning Hackathon</h3>
             <p className="text-[16px]">
-                2024 CISSA Catalyst Hackathon first place and accessibility award. A functional AI-powered application that curates personalized Spotify playlists based on the user’s surroundings, selected mood, and listening history.
+                2024 CISSA Catalyst Hackathon first place and accessibility award. A functional AI-powered application that curates Spotify playlists based on user’s surrounding environment, selected mood, and listening history.
             </p>
             
             <div className="flex justify-center">
